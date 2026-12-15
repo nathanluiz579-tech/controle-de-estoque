@@ -1,0 +1,20 @@
+{
+  "abas": [
+    { "id": "painel", "texto": "Painel" },
+    { "id": "produtos", "texto": "Produtos" },
+    { "id": "movimentacoes", "texto": "Movimentações" }
+  ],
+  "tiposMov": [
+    { "valor": "saida", "texto": "Saída (venda)" },
+    { "valor": "entrada", "texto": "Entrada (compra)" }
+  ],
+  "colunasMov": ["Data", "Produto", "Tipo", "Qtd.", "Valor"],
+  "produtosIniciais": [
+    { "id": 1, "nome": "Caderno universitário", "qtd": 24, "min": 10, "preco": 29.9 },
+    { "id": 2, "nome": "Caneta azul", "qtd": 6, "min": 30, "preco": 2.5 },
+    { "id": 3, "nome": "Lápis preto", "qtd": 18, "min": 8, "preco": 1.8 },
+    { "id": 4, "nome": "Papel sulfite A4", "qtd": 3, "min": 6, "preco": 34 },
+    { "id": 5, "nome": "Cola branca", "qtd": 40, "min": 12, "preco": 6.5 },
+    { "id": 6, "nome": "Pasta com elástico", "qtd": 0, "min": 8, "preco": 8.9 }
+  ]
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estoque de Papelaria</title>
+<link rel="stylesheet" href="js/estilo.css">
+</head>
+<body>
+<main>
+  <h1>Estoque de Papelaria</h1>
+  <p id="aviso-salvar" hidden>⚠️ Sem permissão para salvar neste navegador. Ao fechar, os dados somem.</p>
+
+
+  <!-- Abas montadas pelo JS a partir do JSON -->
+  <nav id="menu-abas"></nav>
+
+  
+  <!-- Painel --> 
+  <section id="painel">
+    <div class="cartoes" id="cartoes"></div>
+    <h2>Precisa repor</h2>
+    <ul id="lista-repor"></ul>
+    <h2>Últimas movimentações</h2>
+    <ul id="lista-ultimas"></ul>
+  </section>
+
+
+  <!-- Produtos -->
+  <section id="produtos" hidden>
+    <div class="barra">
+      <input id="busca" type="search" placeholder="Buscar produto">
+      <button id="novo" class="principal">＋ Novo produto</button>
+    </div>
+    <ul id="lista"></ul>
+  </section>
+
+
+  <!-- Movimentações -->
+  <section id="movimentacoes" hidden>
+    <h2>Registrar movimentação</h2>
+    <form id="form-mov" class="form">
+      <label>Produto <select id="m-produto"></select></label>
+      <label>Tipo <select id="m-tipo"></select></label>
+      <label>Quantidade <input id="m-qtd" type="number" min="1" step="1" value="1" required></label>
+      <button class="principal">Registrar</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <h2>Histórico</h2>
+    <div class="caixa">
+      <table>
+        <thead><tr id="cabecalho-mov"></tr></thead>
+        <tbody id="tabela-mov"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+
+<!-- Janela para criar ou editar produto -->
+<dialog id="dialogo">
+  <form id="form" method="dialog" novalidate>
+    <h2 id="titulo">Novo produto</h2>
+    <label>Nome <input name="nome" required maxlength="50"></label>
+    <label>Quantidade em estoque <input name="qtd" type="number" min="0" step="1" required></label>
+    <label>Preço de venda (R\$) <input name="preco" type="text" placeholder="Ex.: 4,90"></label>
+    <label>Avisar quando restar até <input name="min" type="number" min="0" step="1" required></label>
+    <p id="erro-form" class="erro-texto"></p>
+    <div class="botoes">
+      <button type="button" id="excluir" class="perigo" hidden>Excluir</button>
+      <button type="button" id="cancelar">Cancelar</button>
+      <button class="principal">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="js/home.js"></script>
+</body>
+</html>
